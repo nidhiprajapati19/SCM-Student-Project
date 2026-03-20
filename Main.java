@@ -6,7 +6,7 @@ public class Main {
         StudentManager manager = new StudentManager();
 
         while (true) {
-            System.out.println("\n===== Student Management System =====");
+            System.out.println("\n===== Welcome toStudent Management System =====");
             System.out.println("1. Add Student");
             System.out.println("2. Display Students");
             System.out.println("3. Exit");
