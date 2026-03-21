@@ -12,7 +12,8 @@ public class Main {
             System.out.println("3. Search Student");
             System.out.println("4. Delete Student");
             System.out.println("5. Count Students");
-            System.out.println("6. Exit");
+            System.out.println("6. Update Student");
+            System.out.println("7. Exit");
 
             System.out.print("Enter choice: ");
             int choice = sc.nextInt();
@@ -52,6 +53,17 @@ public class Main {
                     break;
 
                 case 6:
+                    System.out.print("Enter ID to update: ");
+                    int updateId = sc.nextInt();
+                    sc.nextLine();
+
+                    System.out.print("Enter new name: ");
+                    String newName = sc.nextLine();
+
+                    manager.updateStudent(updateId, newName);
+                    break;
+
+                case 7:
                     System.out.println("Exiting...");
                     System.exit(0);
 
