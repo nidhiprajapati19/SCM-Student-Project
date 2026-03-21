@@ -18,4 +18,7 @@ class Student {
     public void display() {
         System.out.println("ID: " + id + " | Name: " + name);
     }
+    public int getId() {
+    return id;
+}
 }

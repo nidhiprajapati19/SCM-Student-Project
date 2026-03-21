@@ -68,7 +68,7 @@ public class Main {
                     System.exit(0);
 
                 default:
-                    System.out.println("❌ Invalid choice!");
+                    System.out.println(" Invalid choice!");
             }
         }
     }

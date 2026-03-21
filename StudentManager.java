@@ -6,7 +6,7 @@ public class StudentManager {
     // Add Student
     public void addStudent(int id, String name) {
         students.add(new Student(id, name));
-        System.out.println("✅ Student added successfully!");
+        System.out.println(" Student added successfully!");
     }
 
     // Display Students
@@ -14,7 +14,7 @@ public class StudentManager {
         if (students.isEmpty()) {
             System.out.println("⚠ No students found.");
         } else {
-            System.out.println("\n📋 Student List:");
+            System.out.println("\n Student List:");
             for (Student s : students) {
                 s.display();
             }
